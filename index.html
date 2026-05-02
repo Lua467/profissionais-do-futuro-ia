@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Profissionais do Futuro | IA na TI</title>
+    
+    <!-- Estilos Externos -->
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;700&family=Fira+Code&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+    <!-- Fundo Animado -->
+    <div id="particles-js"></div>
+
+    <!-- Navegação -->
+    <header>
+        <nav>
+            <div class="logo">LUANA_ADS_PROJETO</div>
+            
+            <!-- Botão de menu mobile (Acessível) -->
+            <button id="menu-icon" aria-label="Abrir menu de navegação">
+                <i class="fas fa-bars"></i>
+            </button>
+
+            <ul id="nav-list">
+                <li><a href="#inicio">Início</a></li>
+                <li><a href="#curso">O Curso</a></li>
+                <li><a href="#simulador">Simulador</a></li>
+                <li><a href="#downloads">Downloads</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="inicio" class="hero">
+            <div class="glass-card main-hero">
+                <h1>Profissionais do <span class="highlight">Futuro</span></h1>
+                <p class="subtitle">O Papel da IA na Tecnologia da Informação</p>
+                <div class="badge">Projeto Extensionista: Educando para a Cidadania (ODS 4 & 9)</div>
+                <a href="#curso" class="btn-primary">Iniciar Jornada</a>
+            </div>
+        </section>
+
+        <!-- Seção do Curso -->
+        <section id="curso" class="content">
+            <h2 class="section-title">Módulos Educativos</h2>
+            
+            <div class="timeline">
+                <!-- Módulo 01 -->
+                <article class="module-card">
+                    <div class="module-info">
+                        <span class="module-number">Módulo 01</span>
+                        <h3>A Revolução da IA na TI</h3>
+                        <p>Como a IA Generativa está mudando o paradigma de ADS.</p>
+                        <ul class="topics">
+                            <li>• IA como Copiloto vs. Piloto</li>
+                            <li>• O fim do código "copia e cola"</li>
+                            <li>• Visão Geral: ODS 4 e 9</li>
+                        </ul>
+                    </div>
+                    <div class="video-placeholder">Aula 01 - Introdução</div>
+                </article>
+
+                <!-- Módulo 02 -->
+                <article class="module-card inverted">
+                    <div class="module-info">
+                        <span class="module-number">Módulo 02</span>
+                        <h3>Hard Skills: Java & Ferramentas</h3>
+                        <p>Acelerando o desenvolvimento Back-end com assistência inteligente.</p>
+                        <div class="code-window">
+                            <div class="code-header">
+                                <span class="dot red"></span>
+                                <span class="dot yellow"></span>
+                                <span class="dot green"></span>
+                            </div>
+                            <pre><code>// IA gera Boilerplate em Java
+public class DevFuturo {
+  private String skill = "Java";
+  private boolean usaIA = true;
+}</code></pre>
+                        </div>
+                    </div>
+                    <div class="video-placeholder">Aula 02 - Prática</div>
+                </article>
+            </div>
+        </section>
+
+        <!-- Simulador -->
+        <section id="simulador" class="content">
+            <div class="glass-card interactive">
+                <h2>Simulador de Produtividade</h2>
+                <p>Quantas horas você gasta programando por dia?</p>
+                <div class="input-group">
+                    <input type="number" id="horasDev" placeholder="Ex: 8" min="1" max="24">
+                    <button onclick="calcularIA()" class="btn-primary">Calcular Impacto</button>
+                </div>
+                <p id="res-ia"></p>
+            </div>
+        </section>
+
+        <!-- Downloads -->
+        <section id="downloads" class="content">
+            <h2 class="section-title">Recursos e Materiais</h2>
+            <div class="grid-downloads">
+                <div class="card-dl">
+                    <i class="fas fa-file-pdf"></i>
+                    <h3>Mini Curso Digital</h3>
+                    <p>Guia completo: Profissionais do Futuro - O Papel da IA na TI.</p>
+                    <a href="Mini Curso - IA na TI.pdf" download class="btn-outline">Baixar PDF</a>
+                </div>
+                <div class="card-dl">
+                    <i class="fab fa-telegram"></i>
+                    <h3>Comunidade</h3>
+                    <p>Canal de suporte e materiais extras.</p>
+                    <a href="#" class="btn-outline">Entrar no Telegram</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Luana Pauvelz | ADS - Tecnologia Inclusiva</p>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="https://cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
